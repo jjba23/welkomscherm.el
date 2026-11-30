@@ -16,7 +16,7 @@
 #
 
 Name:           emacs-welkomscherm
-Version:        1.5.3
+Version:        1.5.5
 Release:        0
 Summary:        Simple welcome screen and dashboard for Emacs
 License:        MIT
@@ -49,6 +49,11 @@ emacs -Q --batch -L . -L test -l test/welkomscherm-test.el -f ert-run-tests-batc
 %{_datadir}/emacs/site-lisp/welkomscherm.elc
 
 %changelog
+* Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 1.5.5
+- Wear the crystal-glass badges of ggg 2.4.0: every badge of its main set is a
+  plate lit from behind, rounded into a capsule and rimmed with a bright
+  hairline.
+
 * Thu Nov 12 2026 Josep Bigorra <jjbigorra@gmail.com> - 1.5.3
 - Pass the test suite in an Emacs that can display no glyph, where the icon
   tests used to fail on a font the frame never had.

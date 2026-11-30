@@ -1,3 +1,11 @@
+elpa-welkomscherm (1.5.5-1) unstable; urgency=medium
+
+  * Wear the crystal-glass badges of ggg 2.4.0: every badge of its main set
+    is a plate lit from behind, rounded into a capsule and rimmed with a
+    bright hairline, so the copies under badges/ come from that set.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Mon, 30 Nov 2026 12:00:00 +0100
+
 elpa-welkomscherm (1.5.3-1) unstable; urgency=medium
 
   * Pass the test suite in an Emacs that can display no glyph: the icon tests
