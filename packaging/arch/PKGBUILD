@@ -6,7 +6,7 @@
 
 # Maintainer: Josep Bigorra <jjbigorra@gmail.com>
 pkgname=emacs-welkomscherm
-pkgver=1.5.6
+pkgver=1.5.7
 pkgrel=1
 pkgdesc="Simple welcome screen and dashboard for Emacs"
 arch=('any')

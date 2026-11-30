@@ -1,3 +1,9 @@
+elpa-welkomscherm (1.5.7-1) unstable; urgency=medium
+
+  * The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Mon, 30 Nov 2026 14:59:02 +0100
+
 elpa-welkomscherm (1.5.6-1) unstable; urgency=medium
 
   * Continuous integration: every pull request now runs the suite on Byggsteg.

@@ -222,3 +222,9 @@ Read this only if you customized the screen; the defaults need no change.
   #+end_src
 
 - *If you enabled form feeds*, rename ~welkomscherm/use-form-feed~ to ~welkomscherm/use-separator~ at your leisure; the old name still works through its obsolete alias.
+* 1.5.7 (2026-11-30)
+
+** Changed
+
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
+
