@@ -1,3 +1,9 @@
+elpa-welkomscherm (1.5.6-1) unstable; urgency=medium
+
+  * Continuous integration: every pull request now runs the suite on Byggsteg.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Mon, 30 Nov 2026 13:16:33 +0100
+
 elpa-welkomscherm (1.5.5-1) unstable; urgency=medium
 
   * Wear the crystal-glass badges of ggg 2.4.0: every badge of its main set
